@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://solid-pro-one.vercel.app/sitemap.xml
